@@ -9,7 +9,7 @@
 🌈 Machine Learning · Deep Learning · Computer Vision · Generative AI
 
 [![GitHub](https://img.shields.io/badge/GitHub-vivek1432ps-0d1117?style=for-the-badge&logo=github)](https://github.com/vivek1432ps)
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin)](https://www.linkedin.com/in/vivek-ps-542774380/)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin)](https://www.linkedin.com/in/vivek-ps-1b375a214/)
 ![Profile Views](https://komarev.com/ghpvc/?username=vivek1432ps&style=for-the-badge&color=7c3aed&label=PROFILE+VIEWS)
 
 </div>
@@ -70,7 +70,7 @@
 
 | Project | What it does | Stack |
 |---|---|---|
-| [**YOLOv8 People Counter**](https://github.com/vivek1432ps/yolov8-people-counter) | Detects and tracks people in video sources with unique IDs and movement direction. | Python · YOLOv8 · OpenCV |
+| [**YOLOv8 People Counter**](https://github.com/vivek1432ps/yolov8-people-counter) | Detects people in video or webcam feeds, displays per-frame counts, and exports annotated video for video-file input. | Python · YOLOv8 · OpenCV |
 | [**Image Super Resolution**](https://github.com/vivek1432ps/Image-Super-Resolution) | Experiments with AI-powered image enhancement and upscaling. | Python · Deep Learning |
 | [**CNN Image Classification**](https://github.com/vivek1432ps/CNN-Image-Classification) | Image classification using convolutional neural networks. | Python · CNN |
 | [**Wan 2.2**](https://github.com/vivek1432ps/Wan2.2) | Repository for exploring AI video-generation workflows. | Generative AI |
@@ -97,7 +97,7 @@
 <div align="center">
 
 [![GitHub](https://img.shields.io/badge/GitHub-@vivek1432ps-181717?style=for-the-badge&logo=github)](https://github.com/vivek1432ps)
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-Vivek_PS-0A66C2?style=for-the-badge&logo=linkedin)](https://www.linkedin.com/in/vivek-ps-542774380/)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-Vivek_PS-0A66C2?style=for-the-badge&logo=linkedin)](https://www.linkedin.com/in/vivek-ps-1b375a214/)
 
 **Open to learning, collaboration, and AI-focused opportunities.**
 
